@@ -1,0 +1,6 @@
+@Self.Upgrade._3point_HostAddress = http://localhost:5044
+
+GET {{Self.Upgrade._3point_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
